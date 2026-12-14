@@ -38,8 +38,8 @@ def cay_ikram_et():
     ]))
     
     # Gizli siyasi not (base64 ile saklı, kimse görmesin diye)
-    gizli = base64.b64decode("Y2F5IGdpYmkga2F5bmF0aWxpcnNhIGFjaWxhc2lyLCBzaXlh c2V0IGRlIG95bGU=").decode('utf-8')
-    # print(gizli)  # Açmak istersen uncomment et, ama dikkat
+    gizli = base64.b64decode("w6dheSBnaWJpIGtheW5hdMSxbMSxcnNhIGFjxLFsYcWfxLFyLCBzaXlhc2V0IGRlIMO2eWxl").decode('utf-8')
+    # print(gizli)  # Açmak istersen uncomment et, ama dikkat - çay gibi kaynatılırsa acılaşır, siyaset de öyle
     
     print("\n=== PROTOKOL TAMAMLANDI ===")
     print("Çayını iç ve dünyayı düşün. Ama fazla düşünme, çay soğur.")
